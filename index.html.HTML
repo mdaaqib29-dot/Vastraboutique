@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VASTRA BOUTIQUE | Bespoke Ladies Tailoring & Custom Stitching Studio</title>
+  <meta name="description" content="Bespoke ladies tailoring and custom dress stitching in Basavanagara, Bengaluru. Home measurement & cloth pickup available. Bridal Maggam blouses, Anarkalis, salwar suits, and lehengas." />
+  <meta property="og:title" content="VASTRA BOUTIQUE | Bespoke Ladies Tailoring & Custom Stitching Studio" />
+  <meta property="og:description" content="Home measurement & cloth pickup available across Bengaluru. Custom ladies tailoring with 48-hour express stitching." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%234A1822' stroke='%23C5A059' stroke-width='4'/><text x='50' y='68' font-family='Georgia,serif' font-size='56' font-weight='bold' fill='%23C5A059' text-anchor='middle'>V</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF7F2',
+            sand: '#F2ECE1',
+            burgundy: '#4A1822',
+            burgundyDark: '#330F17',
+            gold: '#C5A059',
+            goldLight: '#E5D1A4',
+            charcoal: '#1F1A1B',
+            muted: '#6E6365'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1F1A1B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #receiptModal, #receiptModal * {
+        visibility: visible;
+      }
+      #receiptModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: white;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-white">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-[60] hidden items-center gap-2.5 bg-charcoal text-cream text-xs font-semibold px-4 py-3 rounded-xl shadow-xl border border-gold/40 transition">
+    <span class="text-gold">✦</span>
+    <span id="toastMsg">Notification</span>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-burgundy text-cream text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide">
+    <span>🏠 <strong>Home Measurement &amp; Cloth Pickup Available</strong> • Unlock <strong>10% OFF</strong> on ₹5,000+ with Code: <button onclick="copyCode('VASTRA10')" class="bg-gold text-charcoal font-bold px-2 py-0.5 rounded ml-1 hover:bg-goldLight transition" title="Click to copy">VASTRA10</button></span>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-full bg-burgundy text-gold border border-gold flex items-center justify-center font-editorial text-2xl font-bold shadow-sm group-hover:scale-105 transition">
+            V
+          </div>
+          <div>
+            <span class="font-editorial text-2xl sm:text-3xl font-bold tracking-wider text-burgundy block leading-none">VASTRA</span>
+            <span class="text-[10px] tracking-[0.28em] uppercase text-muted font-semibold block mt-0.5">Tailoring Studio</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-charcoal">
+          <a href="#categories" class="hover:text-burgundy transition">Categories</a>
+          <a href="#home-service" class="hover:text-burgundy transition">Home Pickup</a>
+          <a href="#catalog" class="hover:text-burgundy transition">Stitching Services</a>
+          <a href="#rate-card" class="hover:text-burgundy transition">Rate Card</a>
+          <a href="#checkout-section" class="hover:text-burgundy transition">Book Stitching</a>
+        </nav>
+
+        <!-- Actions: Search, Saved, Stitching List, Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <div class="hidden md:flex items-center bg-white border border-gold/30 rounded-full px-3.5 py-1.5">
+            <svg class="w-4 h-4 text-muted mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input id="searchInput" type="text" placeholder="Search blouse, gown..." oninput="syncSearch(this.value)" class="text-xs bg-transparent focus:outline-none w-36 lg:w-44" />
+          </div>
+
+          <button onclick="toggleWishlistFilter()" id="wishlistBtn" title="Saved Designs" class="relative p-2.5 rounded-full hover:bg-sand transition text-burgundy">
+            <svg id="wishlistIcon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            <span id="wishlistCount" class="absolute -top-0.5 -right-0.5 bg-gold text-charcoal text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+          </button>
+
+          <button onclick="openCart()" class="relative flex items-center gap-2 bg-burgundy text-cream px-3.5 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold hover:bg-burgundyDark transition shadow-sm">
+            <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+            <span class="hidden sm:inline">Stitching List</span>
+            <span id="cartCount" class="bg-gold text-charcoal text-xs font-bold px-1.5 py-0.5 rounded-full leading-none">0</span>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-burgundy hover:bg-sand transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 border-t border-gold/20 pt-3 space-y-3">
+        <div class="flex items-center bg-white border border-gold/30 rounded-full px-3.5 py-2 md:hidden">
+          <svg class="w-4 h-4 text-muted mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input id="mobileSearchInput" type="text" placeholder="Search blouse, lehenga, suit..." oninput="syncSearch(this.value)" class="text-xs bg-transparent focus:outline-none w-full" />
+        </div>
+        <nav class="flex flex-col gap-2 text-sm font-medium text-charcoal">
+          <a href="#categories" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-sand">Categories</a>
+          <a href="#home-service" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-sand">Home Measurement &amp; Pickup</a>
+          <a href="#catalog" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-sand">Stitching Services</a>
+          <a href="#rate-card" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg hover:bg-sand">Rate Card</a>
+          <a href="#checkout-section" onclick="toggleMobileMenu()" class="px-3 py-2 rounded-lg bg-burgundy text-cream font-semibold text-center">Book Stitching</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-burgundy via-burgundyDark to-charcoal text-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/40 text-goldLight text-xs uppercase tracking-widest font-semibold">
+          <span>Basavanagara, Bengaluru • Custom Stitching Only</span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+          Bespoke Ladies Tailoring &amp; <span class="text-gold italic">Custom Dress Stitching</span>
+        </h1>
+        <p class="text-cream/85 text-base sm:text-lg max-w-xl leading-relaxed">
+          Bring your own cloth or book our <strong>cloth pickup &amp; measurement at home</strong> service. From bridal Maggam blouses and floor-length Anarkalis to daily-wear salwar suits—crafted to your exact fit.
+        </p>
+        <div class="flex flex-wrap gap-3.5 pt-2">
+          <button type="button" onclick="bookHomeVisit()" class="bg-gold text-charcoal font-bold px-6 py-3.5 rounded-full text-sm hover:bg-goldLight transition shadow-lg">
+            🏠 Book Home Measurement &amp; Cloth Pickup
+          </button>
+          <a href="#rate-card" class="border border-cream/40 text-cream font-semibold px-6 py-3.5 rounded-full text-sm hover:bg-white/10 transition">
+            View Stitching Rates
+          </a>
+        </div>
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg">
+          <div>
+            <p class="font-editorial text-2xl sm:text-3xl font-bold text-gold">4,500+</p>
+            <p class="text-xs text-cream/75">Outfits Stitched</p>
+          </div>
+          <div>
+            <p class="font-editorial text-2xl sm:text-3xl font-bold text-gold">At Home</p>
+            <p class="text-xs text-cream/75">Measurement &amp; Pickup</p>
+          </div>
+          <div>
+            <p class="font-editorial text-2xl sm:text-3xl font-bold text-gold">4.9 ★</p>
+            <p class="text-xs text-cream/75">Client Fit Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Hero Showcase Card -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-2xl overflow-hidden border-2 border-gold/40 shadow-2xl bg-sand text-charcoal">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80" alt="Vastra Boutique Custom Tailoring" class="w-full h-80 sm:h-96 object-cover" />
+          <div class="p-6 bg-cream flex items-center justify-between gap-4">
+            <div>
+              <span class="text-[11px] uppercase tracking-widest text-burgundy font-bold">Studio Visit or Home Service</span>
+              <h3 class="font-editorial text-2xl font-bold text-charcoal">Bridal &amp; Designer Stitching</h3>
+              <p class="text-xs text-muted mt-0.5">Cloth pickup &amp; measurement at home available</p>
+            </div>
+            <a href="#rate-card" class="shrink-0 bg-burgundy text-cream text-xs font-bold px-4 py-2.5 rounded-full hover:bg-burgundyDark transition">
+              View Rates
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Home Measurement & Cloth Pickup Banner -->
+  <section id="home-service" class="py-12 bg-sand/80 border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl border-2 border-gold/40 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-sand">
+          <div>
+            <span class="inline-block text-[11px] uppercase tracking-[0.22em] bg-burgundy text-gold font-bold px-3 py-1 rounded-full">Doorstep Tailoring Service</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-charcoal mt-2">Cloth Pickup &amp; Measurement at Home Available</h2>
+            <p class="text-sm text-muted mt-1">Can't visit our Basavanagara studio? Our master tailor visits your home across Bengaluru.</p>
+          </div>
+          <button type="button" onclick="bookHomeVisit()" class="shrink-0 bg-burgundy text-cream font-bold text-xs sm:text-sm px-6 py-3.5 rounded-full hover:bg-burgundyDark transition shadow">
+            Schedule Home Visit (+₹250) →
+          </button>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-5 pt-6">
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-sand text-burgundy font-bold text-sm flex items-center justify-center shrink-0">1</div>
+            <div>
+              <h3 class="font-bold text-sm text-charcoal">Measurement at Home</h3>
+              <p class="text-xs text-muted mt-0.5">Our master tailor takes exact body measurements at your home or collects a well-fitting sample blouse/kurti.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-sand text-burgundy font-bold text-sm flex items-center justify-center shrink-0">2</div>
+            <div>
+              <h3 class="font-bold text-sm text-charcoal">Safe Cloth Pickup</h3>
+              <p class="text-xs text-muted mt-0.5">We safely collect your unstitched saree, blouse piece, or suit fabric from your doorstep with a digital booking receipt.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-sand text-burgundy font-bold text-sm flex items-center justify-center shrink-0">3</div>
+            <div>
+              <h3 class="font-bold text-sm text-charcoal">Doorstep Delivery &amp; COD</h3>
+              <p class="text-xs text-muted mt-0.5">Your stitched outfit is delivered back home on schedule—pay online or via Cash on Delivery (COD).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories Strip -->
+  <section id="categories" class="py-12 border-b border-gold/20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-xs uppercase tracking-[0.25em] text-burgundy font-bold">What We Stitch</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold mt-1">Tailoring by Garment Type</h2>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
+        <!-- 1. All Services -->
+        <button onclick="selectCategory('All', true)" class="group flex flex-col items-center text-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-2 border-gold p-1 group-hover:scale-105 transition shadow-sm bg-sand">
+            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=400&q=80" alt="All Custom Tailoring Services" class="w-full h-full object-cover object-center rounded-full" />
+          </div>
+          <span class="mt-2.5 text-sm font-semibold group-hover:text-burgundy">All Services</span>
+        </button>
+
+        <!-- 2. Blouse Stitching -->
+        <button onclick="selectCategory('Blouses', true)" class="group flex flex-col items-center text-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-2 border-gold/50 group-hover:border-burgundy p-1 group-hover:scale-105 transition shadow-sm bg-sand">
+            <img src="../IMG-20220430-WA0000.jpg" alt="Designer Saree Blouse Stitching" class="w-full h-full object-cover object-top rounded-full" />
+          </div>
+          <span class="mt-2.5 text-sm font-semibold group-hover:text-burgundy">Blouse Stitching</span>
+        </button>
+
+        <!-- 3. Salwar & Kurtis -->
+        <button onclick="selectCategory('Salwar Suits', true)" class="group flex flex-col items-center text-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-2 border-gold/50 group-hover:border-burgundy p-1 group-hover:scale-105 transition shadow-sm bg-sand">
+            <img src="../Salwar and kurti.png" alt="Salwar Suits & Kurtis Stitching" class="w-full h-full object-cover object-top rounded-full" />
+          </div>
+          <span class="mt-2.5 text-sm font-semibold group-hover:text-burgundy">Salwar &amp; Kurtis</span>
+        </button>
+
+        <!-- 4. Anarkalis & Gowns -->
+        <button onclick="selectCategory('Anarkalis & Gowns', true)" class="group flex flex-col items-center text-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-2 border-gold/50 group-hover:border-burgundy p-1 group-hover:scale-105 transition shadow-sm bg-sand">
+            <img src="../Anarkali and gown.png" alt="Anarkali & Gown Stitching" class="w-full h-full object-cover object-top rounded-full" />
+          </div>
+          <span class="mt-2.5 text-sm font-semibold group-hover:text-burgundy">Anarkalis &amp; Gowns</span>
+        </button>
+
+        <!-- 5. Bridal Tailoring -->
+        <button onclick="selectCategory('Bridal', true)" class="group flex flex-col items-center text-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-2 border-gold/50 group-hover:border-burgundy p-1 group-hover:scale-105 transition shadow-sm bg-sand">
+            <img src="../Bridal.png" alt="Bridal Lehenga & Maggam Tailoring" class="w-full h-full object-cover object-top rounded-full" />
+          </div>
+          <span class="mt-2.5 text-sm font-semibold group-hover:text-burgundy">Bridal Tailoring</span>
+        </button>
+
+        <!-- 6. Saree Pre-Pleating -->
+        <button onclick="selectCategory('Alterations & Draping', true)" class="group flex flex-col items-center text-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-2 border-gold/50 group-hover:border-burgundy p-1 group-hover:scale-105 transition shadow-sm bg-sand">
+            <img src="../Saree Pleating.png" alt="Saree Fall Pico & Pre-Pleating" class="w-full h-full object-cover object-top rounded-full" />
+          </div>
+          <span class="mt-2.5 text-sm font-semibold group-hover:text-burgundy">Saree Pre-Pleating</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Stitching Services Grid -->
+  <section id="catalog" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+      <div>
+        <span class="text-xs uppercase tracking-[0.25em] text-burgundy font-bold">Bring Your Own Cloth or Book Home Pickup</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold mt-1">Signature Stitching Services</h2>
+      </div>
+      <!-- Filter Tabs -->
+      <div id="categoryTabs" class="flex flex-wrap gap-2">
+        <button onclick="selectCategory('All')" data-cat="All" class="cat-tab px-4 py-2 rounded-full text-xs font-semibold bg-burgundy text-cream transition">All</button>
+        <button onclick="selectCategory('Blouses')" data-cat="Blouses" class="cat-tab px-4 py-2 rounded-full text-xs font-semibold bg-sand text-charcoal hover:bg-gold/30 transition">Blouses</button>
+        <button onclick="selectCategory('Salwar Suits')" data-cat="Salwar Suits" class="cat-tab px-4 py-2 rounded-full text-xs font-semibold bg-sand text-charcoal hover:bg-gold/30 transition">Salwar Suits</button>
+        <button onclick="selectCategory('Anarkalis & Gowns')" data-cat="Anarkalis & Gowns" class="cat-tab px-4 py-2 rounded-full text-xs font-semibold bg-sand text-charcoal hover:bg-gold/30 transition">Anarkalis &amp; Gowns</button>
+        <button onclick="selectCategory('Bridal')" data-cat="Bridal" class="cat-tab px-4 py-2 rounded-full text-xs font-semibold bg-sand text-charcoal hover:bg-gold/30 transition">Bridal</button>
+        <button onclick="selectCategory('Alterations & Draping')" data-cat="Alterations & Draping" class="cat-tab px-4 py-2 rounded-full text-xs font-semibold bg-sand text-charcoal hover:bg-gold/30 transition">Draping &amp; Finishing</button>
+      </div>
+    </div>
+
+    <!-- Active Saved Filter Banner -->
+    <div id="wishlistBanner" class="hidden mb-6 p-3.5 rounded-xl bg-burgundy/10 border border-burgundy/30 flex items-center justify-between text-xs">
+      <span class="font-semibold text-burgundy">♥ Showing your saved stitching styles only.</span>
+      <button onclick="toggleWishlistFilter()" class="underline font-bold text-burgundy">Show All Services</button>
+    </div>
+
+    <!-- Services Grid -->
+    <div id="catalogGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </section>
+
+  <!-- Transparent Ladies Tailoring Rate Card -->
+  <section id="rate-card" class="py-16 bg-sand/70 border-y border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs uppercase tracking-[0.25em] text-burgundy font-bold">Transparent Tailoring Prices</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold mt-1">Ladies Custom Stitching Rate Card</h2>
+        <p class="text-sm text-muted mt-2">Stitching charges only (customer provides cloth). Click any service to pre-fill your tailoring booking.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-gold/30 overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-burgundy text-cream text-xs uppercase tracking-wider">
+                <th class="py-4 px-6">Stitching Service</th>
+                <th class="py-4 px-6">Includes</th>
+                <th class="py-4 px-6">Turnaround</th>
+                <th class="py-4 px-6">Stitching Charge</th>
+                <th class="py-4 px-6 text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-sand text-sm">
+              <tr class="hover:bg-cream/60 transition">
+                <td class="py-4 px-6 font-bold text-charcoal">Designer Lining Blouse</td>
+                <td class="py-4 px-6 text-muted">Cotton lining, back hook/zip, piping &amp; tassels</td>
+                <td class="py-4 px-6">3–4 Days</td>
+                <td class="py-4 px-6 font-bold text-burgundy">₹950</td>
+                <td class="py-4 px-6 text-right">
+                  <button onclick="quickSelectService(950)" class="text-xs font-bold bg-sand hover:bg-burgundy hover:text-white text-burgundy px-4 py-2 rounded-full transition">Select</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-cream/60 transition">
+                <td class="py-4 px-6 font-bold text-charcoal">Bridal Maggam / Zardosi Blouse</td>
+                <td class="py-4 px-6 text-muted">Padded cups, hand embroidery framing, silk lining</td>
+                <td class="py-4 px-6">6–8 Days</td>
+                <td class="py-4 px-6 font-bold text-burgundy">₹2,800</td>
+                <td class="py-4 px-6 text-right">
+                  <button onclick="quickSelectService(2800)" class="text-xs font-bold bg-sand hover:bg-burgundy hover:text-white text-burgundy px-4 py-2 rounded-full transition">Select</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-cream/60 transition">
+                <td class="py-4 px-6 font-bold text-charcoal">Salwar Suit / Kurta &amp; Pant Set</td>
+                <td class="py-4 px-6 text-muted">Custom neckline, side slits, pocket &amp; lining</td>
+                <td class="py-4 px-6">4–5 Days</td>
+                <td class="py-4 px-6 font-bold text-burgundy">₹1,350</td>
+                <td class="py-4 px-6 text-right">
+                  <button onclick="quickSelectService(1350)" class="text-xs font-bold bg-sand hover:bg-burgundy hover:text-white text-burgundy px-4 py-2 rounded-full transition">Select</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-cream/60 transition">
+                <td class="py-4 px-6 font-bold text-charcoal">Floor-Length Anarkali / Gown</td>
+                <td class="py-4 px-6 text-muted">12–16 kali flare, can-can option, concealed zip</td>
+                <td class="py-4 px-6">5–7 Days</td>
+                <td class="py-4 px-6 font-bold text-burgundy">₹2,400</td>
+                <td class="py-4 px-6 text-right">
+                  <button onclick="quickSelectService(2400)" class="text-xs font-bold bg-sand hover:bg-burgundy hover:text-white text-burgundy px-4 py-2 rounded-full transition">Select</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-cream/60 transition">
+                <td class="py-4 px-6 font-bold text-charcoal">Bridal Lehenga Skirt &amp; Dupatta Finishing</td>
+                <td class="py-4 px-6 text-muted">Double lining, heavy can-can, velvet border finishing</td>
+                <td class="py-4 px-6">7–10 Days</td>
+                <td class="py-4 px-6 font-bold text-burgundy">₹4,500</td>
+                <td class="py-4 px-6 text-right">
+                  <button onclick="quickSelectService(4500)" class="text-xs font-bold bg-sand hover:bg-burgundy hover:text-white text-burgundy px-4 py-2 rounded-full transition">Select</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-cream/60 transition">
+                <td class="py-4 px-6 font-bold text-charcoal">Saree Fall, Pico &amp; Pre-Pleating</td>
+                <td class="py-4 px-6 text-muted">Ready-to-wear 1-minute drape conversion</td>
+                <td class="py-4 px-6">48 Hours</td>
+                <td class="py-4 px-6 font-bold text-burgundy">₹650</td>
+                <td class="py-4 px-6 text-right">
+                  <button onclick="quickSelectService(650)" class="text-xs font-bold bg-sand hover:bg-burgundy hover:text-white text-burgundy px-4 py-2 rounded-full transition">Select</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complete Tailoring Booking, Measurements, Location & Payment Section -->
+  <section id="checkout-section" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs uppercase tracking-[0.25em] text-burgundy font-bold">Seamless Tailoring Booking</span>
+      <h2 class="font-editorial text-3xl sm:text-4xl font-bold mt-1">Stitching Details, Home Pickup &amp; Payment</h2>
+      <p class="text-sm text-muted mt-2">Choose a boutique visit or book <strong>cloth pickup &amp; measurement at home</strong> with instant digital receipt generation.</p>
+    </div>
+
+    <form id="orderForm" onsubmit="handleOrderSubmit(event)" class="grid lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Column: Customer, Service, Measurements & Location -->
+      <div class="lg:col-span-7 space-y-6">
+
+        <!-- 1. Customer Information -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gold/30 shadow-sm space-y-5">
+          <div class="flex items-center gap-3 border-b border-sand pb-3">
+            <span class="w-7 h-7 rounded-full bg-burgundy text-gold text-xs font-bold flex items-center justify-center">1</span>
+            <h3 class="font-editorial text-2xl font-bold text-charcoal">Customer Details</h3>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Full Name *</label>
+              <input type="text" id="custName" required placeholder="e.g. Ananya Sharma" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Mobile / WhatsApp Number *</label>
+              <input type="tel" id="custPhone" required pattern="[0-9+\-\s]{10,15}" placeholder="+91 98765 43210" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Email Address *</label>
+              <input type="email" id="custEmail" required placeholder="ananya@example.com" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Preferred Delivery / Trial Date *</label>
+              <input type="date" id="deliveryDate" required class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+              <p id="leadTimeHint" class="text-[11px] text-muted mt-1">Earliest available date is auto-adjusted to garment turnaround.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Tailoring Service, Custom Add-ons & Reference Photo -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gold/30 shadow-sm space-y-5">
+          <div class="flex items-center gap-3 border-b border-sand pb-3">
+            <span class="w-7 h-7 rounded-full bg-burgundy text-gold text-xs font-bold flex items-center justify-center">2</span>
+            <h3 class="font-editorial text-2xl font-bold text-charcoal">Custom Stitching &amp; Measurements</h3>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Select Garment Stitching Service</label>
+              <select id="serviceSelect" onchange="updateMinDate(); handleServiceSelectionChange();" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy">
+                <option value="0" data-days="3" data-custom="true">No Design Selected (Custom / Unlisted Design — Confirm After Consultation)</option>
+                <option value="0" data-days="2" data-custom="false">-- None (Use Stitching List Items Only) --</option>
+                <optgroup label="Blouse Stitching">
+                  <option value="950" data-days="4" selected>Designer Lining Blouse (₹950)</option>
+                  <option value="2800" data-days="7">Bridal Maggam / Zardosi Blouse (₹2,800)</option>
+                  <option value="1250" data-days="4">Princess-Cut Padded Blouse (₹1,250)</option>
+                  <option value="1150" data-days="4">Boat Neck &amp; Elbow Sleeve Silk Blouse (₹1,150)</option>
+                  <option value="1300" data-days="4">Deep Back Dori &amp; Heavy Tassel Blouse (₹1,300)</option>
+                  <option value="1200" data-days="4">Puff Sleeve Retro / Designer Blouse (₹1,200)</option>
+                  <option value="1400" data-days="5">High-Neck Collar &amp; Keyhole Back Blouse (₹1,400)</option>
+                  <option value="1050" data-days="4">Katori / Double-Katori Traditional Blouse (₹1,050)</option>
+                </optgroup>
+                <optgroup label="Salwar Suits &amp; Kurtis">
+                  <option value="1350" data-days="5">Salwar Suit / Kurta &amp; Pant Set (₹1,350)</option>
+                  <option value="1450" data-days="5">Indo-Western Co-ord / Kurti Stitching (₹1,450)</option>
+                  <option value="1550" data-days="5">Punjabi Patiala Suit &amp; Dupatta Finishing (₹1,550)</option>
+                  <option value="1650" data-days="5">Pakistani Straight Suit with Lace &amp; Palazzo (₹1,650)</option>
+                  <option value="1750" data-days="5">Sharara / Gharara Suit Set Stitching (₹1,750)</option>
+                  <option value="1400" data-days="4">A-Line / Collar Office Kurti &amp; Trouser (₹1,400)</option>
+                  <option value="1600" data-days="5">Angrakha Style Kurti &amp; Churidar Set (₹1,600)</option>
+                </optgroup>
+                <optgroup label="Anarkalis &amp; Gowns">
+                  <option value="2400" data-days="6">16-Kali Floor-Length Anarkali Stitching (₹2,400)</option>
+                  <option value="2900" data-days="7">Saree-to-Gown Upcycle &amp; Flare Conversion (₹2,900)</option>
+                  <option value="3200" data-days="7">Cape / Jacket Style Layered Anarkali (₹3,200)</option>
+                  <option value="2800" data-days="7">Evening Corset / Pleated Reception Gown (₹2,800)</option>
+                  <option value="2100" data-days="6">Empire-Waist Georgette / Chiffon Maxi Gown (₹2,100)</option>
+                  <option value="2600" data-days="6">Umbrella-Cut Silk Anarkali with Churidar (₹2,600)</option>
+                </optgroup>
+                <optgroup label="Bridal Couture">
+                  <option value="4500" data-days="8">Bridal Lehenga Skirt &amp; Dupatta Finishing (₹4,500)</option>
+                  <option value="6500" data-days="10">Complete Bridal 3-Piece Ensemble (Choli + Lehenga + Dupatta) (₹6,500)</option>
+                  <option value="4800" data-days="8">Panelled Silk / Banarasi Bridal Lehenga (₹4,800)</option>
+                  <option value="3800" data-days="8">Bridal Velvet / Silk Dupatta &amp; Veil Finishing (₹3,800)</option>
+                  <option value="5200" data-days="9">Sangeet / Reception Trail Lehenga Stitching (₹5,200)</option>
+                  <option value="3400" data-days="7">Bridal Peplum Top &amp; Sharara Stitching (₹3,400)</option>
+                </optgroup>
+                <optgroup label="Saree Pre-Pleating &amp; Alterations">
+                  <option value="650" data-days="2">Saree Fall, Pico &amp; 1-Minute Pre-Pleating (₹650)</option>
+                  <option value="350" data-days="2">Saree Fall &amp; Fine Pico Finishing (₹350)</option>
+                  <option value="450" data-days="2">Blouse / Kurti Custom Size Alteration (₹450)</option>
+                  <option value="550" data-days="3">Saree Kuchu / Tassel &amp; Pallu Edging (₹550)</option>
+                  <option value="750" data-days="3">Silk Petticoat / Saree Shapewear Stitching (₹750)</option>
+                </optgroup>
+              </select>
+              <p id="noDesignNote" class="hidden text-[11px] text-burgundy font-medium mt-1.5">
+                ✦ No listed design selected—share your neckline, sleeve, or pattern notes below (or upload a reference photo) and confirm your booking directly.
+              </p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Quantity</label>
+              <input type="number" id="serviceQty" min="1" max="20" value="1" onchange="calculateTotal()" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+            </div>
+          </div>
+
+          <!-- Add-on Customizations -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Tailoring Add-Ons</label>
+            <div class="grid sm:grid-cols-3 gap-3">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl border border-gold/30 bg-cream/30 cursor-pointer text-xs font-medium">
+                <input type="checkbox" class="addon-check accent-burgundy" data-label="Padded Cups" value="300" onchange="calculateTotal()" />
+                <span>Padded Cups (+₹300)</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl border border-gold/30 bg-cream/30 cursor-pointer text-xs font-medium">
+                <input type="checkbox" class="addon-check accent-burgundy" data-label="Latkan & Piping" value="850" onchange="calculateTotal()" />
+                <span>Latkan &amp; Piping (+₹850)</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl border border-gold/30 bg-cream/30 cursor-pointer text-xs font-medium">
+                <input type="checkbox" id="expressCheck" class="addon-check accent-burgundy" data-label="Express 48-Hr" value="600" onchange="updateMinDate(); calculateTotal();" />
+                <span>Express 48-Hr (+₹600)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Optional Quick Measurements -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Measurements (Inches — Optional, or our Master Tailor measures at your home / studio)</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <input type="text" id="measBust" placeholder="Bust (e.g. 36)" class="px-3 py-2 rounded-xl border border-gold/30 bg-cream/30 text-xs focus:outline-none focus:border-burgundy" />
+              <input type="text" id="measWaist" placeholder="Waist (e.g. 30)" class="px-3 py-2 rounded-xl border border-gold/30 bg-cream/30 text-xs focus:outline-none focus:border-burgundy" />
+              <input type="text" id="measHip" placeholder="Hip (e.g. 38)" class="px-3 py-2 rounded-xl border border-gold/30 bg-cream/30 text-xs focus:outline-none focus:border-burgundy" />
+              <input type="text" id="measLength" placeholder="Length (e.g. 15)" class="px-3 py-2 rounded-xl border border-gold/30 bg-cream/30 text-xs focus:outline-none focus:border-burgundy" />
+            </div>
+            <textarea id="styleNotes" rows="2" placeholder="Describe unlisted design, neckline style, sleeve length, back design, or special fitting notes..." class="mt-3 w-full px-3.5 py-2 rounded-xl border border-gold/30 bg-cream/30 text-xs focus:outline-none focus:border-burgundy"></textarea>
+          </div>
+
+          <!-- Design Reference Photo Upload -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Design Reference Photo (Optional)</label>
+            <div class="flex items-center gap-4">
+              <label class="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-dashed border-gold/60 bg-cream/40 hover:bg-sand/50 cursor-pointer text-xs font-medium text-burgundy transition">
+                <span>📎 Upload Neckline / Sleeve / Pattern Reference</span>
+                <input type="file" id="refPhotoInput" accept="image/*" onchange="previewRefPhoto(event)" class="hidden" />
+              </label>
+              <div id="refPreviewWrap" class="hidden relative w-14 h-14 rounded-xl overflow-hidden border border-gold/50 shrink-0">
+                <img id="refPreviewImg" src="" alt="Reference" class="w-full h-full object-cover" />
+                <button type="button" onclick="clearRefPhoto()" class="absolute top-0 right-0 bg-charcoal/80 text-white text-[10px] w-4 h-4 flex items-center justify-center">&times;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Cloth Pickup, Home Measurement & Studio Location -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gold/30 shadow-sm space-y-5">
+          <div class="flex items-center gap-3 border-b border-sand pb-3">
+            <span class="w-7 h-7 rounded-full bg-burgundy text-gold text-xs font-bold flex items-center justify-center">3</span>
+            <h3 class="font-editorial text-2xl font-bold text-charcoal">Cloth Pickup &amp; Measurement Mode</h3>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <label id="locCard-studio" class="p-4 rounded-xl border-2 border-burgundy bg-cream/60 cursor-pointer flex items-start gap-3 transition">
+              <input type="radio" name="locationMode" value="studio" checked onchange="toggleLocationMode()" class="mt-1 accent-burgundy" />
+              <div>
+                <span class="font-bold text-sm block text-burgundy">Visit VASTRA BOUTIQUE (Free)</span>
+                <span class="text-xs text-muted block mt-0.5">1st Main Rd, Talacauvery Layout, Basavanagara, Bengaluru 560037</span>
+              </div>
+            </label>
+
+            <label id="locCard-doorstep" class="p-4 rounded-xl border border-gold/40 bg-white cursor-pointer flex items-start gap-3 transition">
+              <input type="radio" name="locationMode" value="doorstep" onchange="toggleLocationMode()" class="mt-1 accent-burgundy" />
+              <div>
+                <span class="font-bold text-sm block text-charcoal">🏠 Home Measurement &amp; Cloth Pickup (+₹250)</span>
+                <span class="text-xs text-muted block mt-0.5">Our master tailor visits your home for measurements, cloth pickup &amp; delivery</span>
+              </div>
+            </label>
+          </div>
+
+          <!-- Appointment / Pickup Time Slot -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Preferred Studio / Home Visit Time Slot</label>
+            <select id="timeSlot" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy">
+              <option value="9:00 AM – 1:00 PM">Morning (9:00 AM – 2:00 PM)</option>
+              <option value="1:00 PM – 5:00 PM">Afternoon (3:00 PM – 5:00 PM)</option>
+              <option value="5:00 PM – 10:00 PM">Evening (5:00 PM – 10:00 PM)</option>
+            </select>
+          </div>
+
+          <!-- Studio Map Card -->
+          <div id="studioInfoBox" class="p-4 rounded-xl bg-sand/60 border border-gold/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="text-xs space-y-1">
+              <p class="font-bold text-charcoal">📍 VASTRA BOUTIQUE Studio</p>
+              <p class="text-muted">1st Main Rd, Talacauvery Layout, Basavanagara, Bengaluru • Open Daily: 9:00 AM – 10:00 PM</p>
+            </div>
+            <a href="https://maps.app.goo.gl/5hp9WFnTPieXuvzp6?g_st=aw" target="_blank" class="shrink-0 text-xs font-bold text-burgundy underline">
+              Open in Google Maps →
+            </a>
+          </div>
+
+          <!-- Home Measurement & Cloth Pickup Details -->
+          <div id="doorstepFields" class="hidden space-y-4 pt-2 border-t border-sand">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy mb-2">What do you need during the home visit?</label>
+              <div class="grid sm:grid-cols-3 gap-2.5 text-xs">
+                <label class="flex items-center gap-2 p-2.5 rounded-xl border border-gold/40 bg-cream/50 cursor-pointer font-medium">
+                  <input type="checkbox" class="home-visit-opt accent-burgundy" value="Measurement at Home" checked />
+                  <span>Measurement at Home</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 rounded-xl border border-gold/40 bg-cream/50 cursor-pointer font-medium">
+                  <input type="checkbox" class="home-visit-opt accent-burgundy" value="Cloth Pickup" checked />
+                  <span>Unstitched Cloth Pickup</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 rounded-xl border border-gold/40 bg-cream/50 cursor-pointer font-medium">
+                  <input type="checkbox" class="home-visit-opt accent-burgundy" value="Sample Garment Pickup" />
+                  <span>Sample Blouse Pickup</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1">House / Flat No., Street &amp; Area *</label>
+                <input type="text" id="custAddress" placeholder="Flat 302, Lotus Enclave, Vignan Nagar" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1">City &amp; State</label>
+                <input type="text" id="custCity" value="Bengaluru, Karnataka" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1">Pincode *</label>
+                <input type="text" id="custPincode" pattern="[0-9]{6}" placeholder="560037" class="w-full px-4 py-2.5 rounded-xl border border-gold/40 bg-cream/40 text-sm focus:outline-none focus:border-burgundy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Live Price Summary & Payment Gateway -->
+      <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
+        <div class="bg-white p-6 sm:p-8 rounded-2xl border-2 border-gold/40 shadow-lg space-y-5">
+          <div class="flex items-center justify-between border-b border-sand pb-3">
+            <h3 class="font-editorial text-2xl font-bold text-burgundy">Stitching Estimate</h3>
+            <span class="text-xs bg-sand px-2.5 py-1 rounded-full font-semibold text-burgundy">INR (₹)</span>
+          </div>
+
+          <!-- Coupon Input -->
+          <div class="flex gap-2">
+            <input type="text" id="couponInput" placeholder="Promo code (VASTRA10 on ₹5,000+)" class="flex-1 px-3.5 py-2 rounded-xl border border-gold/40 bg-cream/40 text-xs uppercase focus:outline-none focus:border-burgundy" />
+            <button type="button" onclick="applyCoupon()" class="px-4 py-2 rounded-xl bg-charcoal text-cream text-xs font-bold hover:bg-burgundy transition">Apply</button>
+          </div>
+          <p id="couponMsg" class="text-xs hidden"></p>
+
+          <!-- Itemized Breakdown -->
+          <div id="priceBreakdown" class="space-y-2.5 text-sm border-b border-sand pb-4"></div>
+
+          <!-- Totals (No GST) -->
+          <div class="space-y-2 text-sm">
+            <div class="flex justify-between text-muted">
+              <span>Stitching Subtotal</span>
+              <span id="subtotalText">₹950</span>
+            </div>
+            <div id="discountRow" class="hidden flex justify-between text-emerald-700 font-medium">
+              <span>Promo Discount (10%)</span>
+              <span id="discountText">-₹0</span>
+            </div>
+            <div class="flex justify-between text-muted">
+              <span>Home Measurement &amp; Cloth Pickup</span>
+              <span id="shippingText">₹0</span>
+            </div>
+            <div class="flex justify-between text-lg font-bold text-charcoal pt-2 border-t border-sand">
+              <span>Grand Total</span>
+              <span id="grandTotalText" class="text-burgundy">₹950</span>
+            </div>
+          </div>
+
+          <!-- Payment Option Selector (Includes COD) -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Payment Option</label>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <label id="planCard-full" class="p-2.5 rounded-xl border-2 border-burgundy bg-cream text-burgundy text-center cursor-pointer font-semibold transition">
+                <input type="radio" name="payPlan" value="full" checked onchange="calculateTotal()" class="hidden" />
+                <span>100% Full (Online)</span>
+              </label>
+              <label id="planCard-advance" class="p-2.5 rounded-xl border border-gold/40 text-charcoal text-center cursor-pointer font-semibold hover:bg-cream transition">
+                <input type="radio" name="payPlan" value="advance" onchange="calculateTotal()" class="hidden" />
+                <span>50% Advance (Online)</span>
+              </label>
+              <label id="planCard-cod" class="p-2.5 rounded-xl border border-gold/40 text-charcoal text-center cursor-pointer font-semibold hover:bg-cream transition">
+                <input type="radio" name="payPlan" value="cod" onchange="calculateTotal()" class="hidden" />
+                <span>Cash on Delivery (COD)</span>
+              </label>
+              <label id="planCard-studio" class="p-2.5 rounded-xl border border-gold/40 text-charcoal text-center cursor-pointer font-semibold hover:bg-cream transition">
+                <input type="radio" name="payPlan" value="studio" onchange="calculateTotal()" class="hidden" />
+                <span>Pay at Studio</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Payment Gateway Tabs -->
+          <div id="paymentMethodsBox" class="space-y-3 pt-2">
+            <div class="flex rounded-xl bg-sand p-1 text-xs font-bold">
+              <button type="button" onclick="switchPayTab('upi')" id="tab-upi" class="pay-tab flex-1 py-2 rounded-lg bg-burgundy text-cream transition">UPI / QR</button>
+              <button type="button" onclick="switchPayTab('card')" id="tab-card" class="pay-tab flex-1 py-2 rounded-lg text-charcoal transition">Card</button>
+              <button type="button" onclick="switchPayTab('netbanking')" id="tab-netbanking" class="pay-tab flex-1 py-2 rounded-lg text-charcoal transition">Net Banking</button>
+            </div>
+
+            <!-- UPI Panel -->
+            <div id="panel-upi" class="p-4 rounded-xl bg-cream border border-gold/30 text-center space-y-2.5">
+              <div class="w-28 h-28 mx-auto bg-white p-2 rounded-xl border border-gold/40 flex items-center justify-center">
+                <svg viewBox="0 0 100 100" class="w-full h-full text-charcoal fill-current">
+                  <rect x="10" y="10" width="25" height="25" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <rect x="17" y="17" width="11" height="11"/>
+                  <rect x="65" y="10" width="25" height="25" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <rect x="72" y="17" width="11" height="11"/>
+                  <rect x="10" y="65" width="25" height="25" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <rect x="17" y="72" width="11" height="11"/>
+                  <rect x="45" y="15" width="10" height="10"/>
+                  <rect x="45" y="35" width="10" height="20"/>
+                  <rect x="15" y="45" width="20" height="10"/>
+                  <rect x="65" y="45" width="25" height="10"/>
+                  <rect x="45" y="65" width="15" height="25"/>
+                  <rect x="70" y="70" width="20" height="20"/>
+                </svg>
+              </div>
+              <p class="text-xs text-muted">Scan or tap below with GPay, PhonePe, Paytm or BHIM</p>
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                <div class="inline-flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border border-gold/30 text-xs font-mono">
+                  <span>mdaaqib29-1@okaxis</span>
+                  <button type="button" onclick="copyUpi()" class="text-burgundy font-bold underline">Copy</button>
+                </div>
+                <a id="upiDeepLink" href="#" class="inline-flex items-center bg-burgundy text-cream px-3 py-1.5 rounded-lg text-xs font-bold hover:bg-burgundyDark transition">
+                  Open UPI App
+                </a>
+              </div>
+            </div>
+
+            <!-- Card Panel -->
+            <div id="panel-card" class="hidden p-4 rounded-xl bg-cream border border-gold/30 space-y-3">
+              <input type="text" id="cardNumber" maxlength="19" placeholder="Card Number (XXXX XXXX XXXX 4242)" class="w-full px-3.5 py-2 rounded-lg border border-gold/40 bg-white text-xs" />
+              <div class="grid grid-cols-2 gap-2">
+                <input type="text" id="cardExpiry" maxlength="5" placeholder="MM/YY" class="px-3.5 py-2 rounded-lg border border-gold/40 bg-white text-xs" />
+                <input type="password" id="cardCvv" maxlength="4" placeholder="CVV" class="px-3.5 py-2 rounded-lg border border-gold/40 bg-white text-xs" />
+              </div>
+            </div>
+
+            <!-- Net Banking Panel -->
+            <div id="panel-netbanking" class="hidden p-4 rounded-xl bg-cream border border-gold/30">
+              <select id="bankSelect" class="w-full px-3.5 py-2 rounded-lg border border-gold/40 bg-white text-xs">
+                <option>HDFC Bank</option>
+                <option>ICICI Bank</option>
+                <option>State Bank of India (SBI)</option>
+                <option>Axis Bank</option>
+                <option>Kotak Mahindra Bank</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" id="submitOrderBtn" class="w-full py-4 rounded-full bg-burgundy text-cream font-bold text-sm hover:bg-burgundyDark transition shadow-lg">
+            Confirm &amp; Pay ₹950
+          </button>
+          <p class="text-[11px] text-center text-muted">🔒 Zero Hidden Charges • Instant Digital Receipt &amp; WhatsApp Confirmation</p>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- The Client Edits (Social Proof) -->
+  <section id="client-edits" class="py-16 bg-sand/60 border-t border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-xs uppercase tracking-[0.25em] text-burgundy font-bold">Real Brides &amp; Patrons</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold mt-1">Client Tailoring Reviews</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-gold/25 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-gold text-sm">★★★★★</span>
+            <span class="text-xs text-muted">Basavanagara, Bengaluru</span>
+          </div>
+          <p class="text-sm text-charcoal leading-relaxed">“Vastra Boutique stitched all 4 of my wedding silk blouses with Maggam detailing. Zero alteration needed on the first trial—the princess-cut fit was perfection.”</p>
+          <p class="text-xs font-bold text-burgundy">— Meera Krishnan</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-gold/25 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-gold text-sm">★★★★★</span>
+            <span class="text-xs text-muted">Kaggadaspura, Bengaluru</span>
+          </div>
+          <p class="text-sm text-charcoal leading-relaxed">“Booked measurement at home and cloth pickup for my Banarasi salwar suit. The master tailor was punctual and COD made the whole process effortless.”</p>
+          <p class="text-xs font-bold text-burgundy">— Shweta Kulkarni</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-gold/25 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-gold text-sm">★★★★★</span>
+            <span class="text-xs text-muted">Vignan Nagar, Bengaluru</span>
+          </div>
+          <p class="text-sm text-charcoal leading-relaxed">“Their 48-hour express Anarkali stitching saved me before a family sangeet. Transparent pricing and wonderful master tailors.”</p>
+          <p class="text-xs font-bold text-burgundy">— Divya Menon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Trust Pillars -->
+  <section class="py-12 bg-cream border-t border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+      <div class="p-5 rounded-2xl bg-white border border-gold/20">
+        <div class="text-2xl mb-2">👑</div>
+        <h4 class="font-bold text-sm text-burgundy uppercase tracking-wider">100% Men Led</h4>
+        <p class="text-xs text-muted mt-1">Experienced master tailors &amp; pattern drafters in Bengaluru.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white border border-gold/20">
+        <div class="text-2xl mb-2">🪡</div>
+        <h4 class="font-bold text-sm text-burgundy uppercase tracking-wider">Bespoke Fit Guarantee</h4>
+        <p class="text-xs text-muted mt-1">Complimentary minor fit adjustments within 14 days of delivery.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white border border-gold/20">
+        <div class="text-2xl mb-2">🏠</div>
+        <h4 class="font-bold text-sm text-burgundy uppercase tracking-wider">Home Measurement &amp; Pickup</h4>
+        <p class="text-xs text-muted mt-1">Doorstep body measurement &amp; cloth pickup across Bengaluru.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white border border-gold/20">
+        <div class="text-2xl mb-2">💵</div>
+        <h4 class="font-bold text-sm text-burgundy uppercase tracking-wider">COD &amp; Flexible Pay</h4>
+        <p class="text-xs text-muted mt-1">Cash on Delivery, UPI, Cards, 50% advance, or pay at the studio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-burgundyDark text-cream/85 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/15 text-sm">
+      <div>
+        <span class="font-editorial text-3xl font-bold text-gold block">VASTRA BOUTIQUE</span>
+        <p class="text-xs text-cream/70 mt-2 leading-relaxed">
+          Tailoring &amp; Custom Stitching Studio. Bring your cloth or book home measurement &amp; cloth pickup—we craft bridal blouses, suits, Anarkalis, and lehengas tailored to your exact fit.
+        </p>
+      </div>
+      <div>
+        <h5 class="font-bold text-gold uppercase text-xs tracking-widest mb-3">Quick Links</h5>
+        <ul class="space-y-2 text-xs">
+          <li><a href="#home-service" class="hover:text-gold">Home Measurement &amp; Pickup</a></li>
+          <li><a href="#catalog" class="hover:text-gold">Stitching Services</a></li>
+          <li><a href="#rate-card" class="hover:text-gold">Stitching Rate Card</a></li>
+          <li><a href="#checkout-section" class="hover:text-gold">Book Stitching Online</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold text-gold uppercase text-xs tracking-widest mb-3">Visit Our boutique</h5>
+        <p class="text-xs leading-relaxed text-cream/75">
+          1st Main Rd, Talacauvery Layout,<br />
+          Basavanagara, Bengaluru – 560037<br />
+          Phone: +91 90363 78573<br />
+          <a href="https://maps.app.goo.gl/5hp9WFnTPieXuvzp6?g_st=aw" target="_blank" class="text-gold underline mt-1 inline-block">Get Directions</a>
+        </p>
+      </div>
+      <div>
+        <h5 class="font-bold text-gold uppercase text-xs tracking-widest mb-3">Studio Hours</h5>
+        <p class="text-xs text-cream/75">Monday – Sunday: 9:00 AM to 10:00 PM</p>
+        <div class="flex flex-wrap gap-2 mt-4">
+          <a href="https://wa.me/919036378573?text=Hello%20VASTRA%20BOUTIQUE%2C%20I%20would%20like%20to%20book%20home%20measurement%20and%20cloth%20pickup%20for%20stitching." target="_blank" class="bg-gold text-charcoal font-bold text-xs px-4 py-2.5 rounded-full hover:bg-goldLight transition">
+            WhatsApp
+          </a>
+          <a href="https://www.instagram.com/vas_traboutique?igsh=MWhldHkwNGw3N3BjNQ==" target="_blank" class="border border-gold/50 text-gold font-bold text-xs px-4 py-2.5 rounded-full hover:bg-white/10 transition">
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-xs text-cream/60 pt-6">© 2026 VASTRA BOUTIQUE. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Service Quick-View Modal -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div class="bg-cream max-w-2xl w-full rounded-2xl border border-gold/40 shadow-2xl overflow-hidden grid sm:grid-cols-2">
+      <div class="h-64 sm:h-auto bg-sand">
+        <img id="modalImg" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <div class="flex items-start justify-between gap-2">
+            <span id="modalMeta" class="text-[11px] uppercase tracking-wider text-muted font-semibold"></span>
+            <button onclick="closeProductModal()" class="text-muted hover:text-charcoal text-xl leading-none">&times;</button>
+          </div>
+          <h3 id="modalTitle" class="font-editorial text-2xl font-bold text-charcoal leading-snug"></h3>
+          <p id="modalPrice" class="text-lg font-bold text-burgundy"></p>
+          <p id="modalDesc" class="text-xs text-muted leading-relaxed"></p>
+          <p id="modalIncludes" class="text-xs text-charcoal bg-sand/70 px-3 py-2 rounded-lg"></p>
+          <p class="text-[11px] text-burgundy font-semibold">* Stitching service only — studio drop-off or home cloth pickup available.</p>
+        </div>
+
+        <button id="modalAddBtn" class="w-full py-3 rounded-full bg-burgundy text-cream text-xs font-bold hover:bg-burgundyDark transition">
+          + Add to Stitching List
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Out Stitching List Drawer -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeCart()" class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-md bg-cream shadow-2xl flex flex-col">
+      <div class="p-6 bg-burgundy text-cream flex items-center justify-between">
+        <h3 class="font-editorial text-2xl font-bold">Your Stitching List</h3>
+        <button onclick="closeCart()" class="text-cream/80 hover:text-white text-2xl leading-none">&times;</button>
+      </div>
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+      <div class="p-6 bg-white border-t border-gold/30 space-y-4">
+        <div class="flex justify-between font-bold text-base">
+          <span>List Subtotal</span>
+          <span id="drawerSubtotal" class="text-burgundy">₹0</span>
+        </div>
+        <button onclick="proceedToCheckoutFromDrawer()" class="w-full py-3.5 rounded-full bg-burgundy text-cream font-bold text-sm hover:bg-burgundyDark transition">
+          Proceed to Measurements &amp; Booking
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Digital Receipt Confirmation Modal -->
+  <div id="receiptModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div class="bg-white max-w-lg w-full max-h-[90vh] overflow-y-auto rounded-2xl border-2 border-gold shadow-2xl">
+      <div class="bg-burgundy text-cream p-6 text-center">
+        <span class="inline-block px-3 py-1 rounded-full bg-gold text-charcoal text-xs font-bold uppercase tracking-wider mb-2">Booking Confirmed</span>
+        <h3 class="font-editorial text-3xl font-bold">VASTRA BOUTIQUE</h3>
+        <p class="text-xs text-cream/80 mt-1">Official Custom Tailoring Receipt</p>
+      </div>
+      <div id="receiptBody" class="p-6 space-y-4 text-sm"></div>
+      <div class="p-5 bg-sand/50 border-t border-gold/25 flex flex-wrap gap-3 justify-between no-print">
+        <button onclick="window.print()" class="px-4 py-2.5 rounded-full border border-burgundy text-burgundy text-xs font-bold hover:bg-burgundy hover:text-white transition">
+          Print / Save PDF
+        </button>
+        <a id="whatsappReceiptLink" href="#" target="_blank" class="px-4 py-2.5 rounded-full bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 transition">
+          Send on WhatsApp
+        </a>
+        <button onclick="closeReceipt()" class="px-4 py-2.5 rounded-full bg-charcoal text-white text-xs font-bold">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Purely Custom Stitching Services across all 5 categories
+    const catalogData = [
+      // --- BLOUSES (8 Designs) ---
+      {
+        id: 'BL-101',
+        name: 'Designer Lining Blouse Stitching',
+        category: 'Blouses',
+        price: 950,
+        tag: 'Most Popular',
+        includes: 'Cotton lining, custom neckline, back hook/zip, piping & tassels • 3–4 Days',
+        desc: 'Precision-tailored saree blouse drafted to your exact measurements with reinforced seams and neat inner finishing.',
+        image: 'BL 101.jpg'
+      },
+      {
+        id: 'BL-102',
+        name: 'Bridal Maggam / Zardosi Blouse Stitching',
+        category: 'Blouses',
+        price: 2800,
+        tag: 'Bridal Special',
+        includes: 'Padded cups, embroidery framing, silk lining & custom tie-back • 6–8 Days',
+        desc: 'Expert bridal blouse construction designed around heavy hand-work and Maggam borders for a zero-wrinkle fit.',
+        image: 'blouse/BL 102.png'
+      },
+      {
+        id: 'BL-103',
+        name: 'Princess-Cut Padded Blouse Stitching',
+        category: 'Blouses',
+        price: 1250,
+        tag: 'Bestseller',
+        includes: 'Soft padded cups, invisible side zip & boat/deep-back cut • 3–4 Days',
+        desc: 'Sculpted princess-cut silhouette that offers structured support without needing extra innerwear.',
+        image: 'BL 103.jpg'
+      },
+      {
+        id: 'BL-104',
+        name: 'Boat Neck & Elbow Sleeve Silk Blouse',
+        category: 'Blouses',
+        price: 1150,
+        tag: 'Classic Cut',
+        includes: 'High boat neckline, elbow-length sleeves, cotton lining & back hook • 3–4 Days',
+        desc: 'Elegant boat-neck blouse tailored for Kanjeevaram and Banarasi silk sarees with neat piping.',
+        image: 'BL 104.png'
+      },
+      {
+        id: 'BL-105',
+        name: 'Deep Back Dori & Heavy Tassel Blouse',
+        category: 'Blouses',
+        price: 1050,
+        tag: 'Festive Fit',
+        includes: 'Deep V/U back cut, custom fabric dori, handcrafted latkans & lining • 3–4 Days',
+        desc: 'Statement back-tie blouse with reinforced shoulder grip so sleeves stay securely in place.',
+        image: 'BL 105.png'
+      },
+      {
+        id: 'BL-106',
+        name: 'Puff Sleeve Retro / Designer Blouse',
+        category: 'Blouses',
+        price: 1200,
+        tag: 'Trending',
+        includes: 'Structured puff sleeves, sweetheart neckline, cotton lining & zip/hook • 3–4 Days',
+        desc: 'Vintage-inspired puff-sleeve blouse drafted for a crisp shoulder silhouette without sagging.',
+        image: 'blouse/BL 106.webp'
+      },
+      {
+        id: 'BL-107',
+        name: 'High-Neck Collar & Keyhole Back Blouse',
+        category: 'Blouses',
+        price: 1300,
+        tag: 'Modern Cut',
+        includes: 'Mandarin/halter collar, teardrop back keyhole, padded cups & side zip • 4–5 Days',
+        desc: 'Contemporary high-neck blouse ideal for organza, tissue, and lightweight party sarees.',
+        image: 'blouse/BL 107.png'
+      },
+      {
+        id: 'BL-108',
+        name: 'Katori / Double-Katori Traditional Blouse',
+        category: 'Blouses',
+        price: 1350,
+        tag: 'Comfort Fit',
+        includes: '3-piece contoured katori bust shaping, pure cotton lining & piping • 3–4 Days',
+        desc: 'Traditional contoured katori pattern designed for all-day comfort and natural support.',
+        image: 'blouse/BL 108.jpeg'
+      },
+
+      // --- SALWAR SUITS (7 Designs) ---
+      {
+        id: 'SL-101',
+        name: 'Salwar Suit / Kurta & Pant Stitching',
+        category: 'Salwar Suits',
+        price: 1350,
+        tag: 'Everyday Fit',
+        includes: 'Custom neckline, side slits, trouser pocket & cotton lining • 4–5 Days',
+        desc: 'Complete 2-piece suit tailoring from your dress material—choose straight pants, churidar, patiala, or palazzo.',
+        image: 'Salwar/SL 101.jpeg'
+      },
+      {
+        id: 'SL-102',
+        name: 'Indo-Western Co-ord / Kurti Stitching',
+        category: 'Salwar Suits',
+        price: 1450,
+        tag: 'Modern Cut',
+        includes: 'Collar/lapel detailing, cuffed sleeves & wide-leg trouser • 4–5 Days',
+        desc: 'Tailored contemporary co-ord sets, shirt-kurtis, and fusion wear crafted from your chosen cloth.',
+        image: 'Salwar/SL 102.png'
+      },
+      {
+        id: 'SL-103',
+        name: 'Punjabi Patiala Suit & Dupatta Finishing',
+        category: 'Salwar Suits',
+        price: 1550,
+        tag: 'Classic Flare',
+        includes: 'Full-pleated Patiala salwar, short/mid kameez, lining & gota border • 4–5 Days',
+        desc: 'Generously pleated traditional Patiala salwar paired with a tailored kameez and finished dupatta.',
+        image: 'Salwar/SL 103.png'
+      },
+      {
+        id: 'SL-104',
+        name: 'Pakistani Straight Suit with Lace & Palazzo',
+        category: 'Salwar Suits',
+        price: 1650,
+        tag: 'Bestseller',
+        includes: 'Long straight kurta, organza/lace sleeve inserts, wide palazzo & lining • 4–5 Days',
+        desc: 'Graceful long-line Pakistani suit tailored with delicate lace edging and flared palazzo bottoms.',
+        image: 'Salwar/SL 104.png'
+      },
+      {
+        id: 'SL-105',
+        name: 'Sharara / Gharara Suit Set Stitching',
+        category: 'Salwar Suits',
+        price: 1750,
+        tag: 'Festive',
+        includes: 'Short kurti, double-tiered flared sharara/gharara & full cotton lining • 5–6 Days',
+        desc: 'Statement festive sharara set drafted with balanced knee gathers and comfortable elasticized/drawstring waist.',
+        image: 'Salwar/SL 105.webp'
+      },
+      {
+        id: 'SL-106',
+        name: 'A-Line / Collar Office Kurti & Trouser',
+        category: 'Salwar Suits',
+        price: 1400,
+        tag: 'Workwear',
+        includes: 'Mandarin/shirt collar, concealed placket, side pockets & cigarette pants • 3–4 Days',
+        desc: 'Crisp, breathable daily and office-wear kurta-trouser set tailored for clean drape and easy movement.',
+        image: 'Salwar/SL 106.jpeg'
+      },
+      {
+        id: 'SL-107',
+        name: 'Angrakha Style Kurti & Churidar Set',
+        category: 'Salwar Suits',
+        price: 1600,
+        tag: 'Designer Cut',
+        includes: 'Asymmetric overlap bodice, side dori tie-up, full lining & churidar • 4–5 Days',
+        desc: 'Flattering wrap-front Angrakha kurta finished with custom piping and handcrafted side tassels.',
+        image: 'Salwar/SL 107.jpeg'
+      },
+
+      // --- ANARKALIS & GOWNS (6 Designs) ---
+      {
+        id: 'AK-101',
+        name: '16-Kali Floor-Length Anarkali Stitching',
+        category: 'Anarkalis & Gowns',
+        price: 2400,
+        tag: 'Festive',
+        includes: '12–16 kali flare drafting, concealed side zip & full lining • 5–7 Days',
+        desc: 'Graceful flared Anarkali or evening gown stitched from your silk, georgette, or chanderi cloth.',
+        image: 'Anarkali/AK 101.png'
+      },
+      {
+        id: 'AK-102',
+        name: 'Saree-to-Gown Upcycle & Flare Conversion',
+        category: 'Anarkalis & Gowns',
+        price: 2900,
+        tag: 'Signature Service',
+        includes: 'Full saree border placement, pleated/panelled skirt, crepe lining & zip • 6–7 Days',
+        desc: 'Transform your cherished Kanjeevaram, Banarasi, or georgette saree into a bespoke floor-length gown.',
+        image: 'Anarkali/AK 102.png'
+      },
+      {
+        id: 'AK-103',
+        name: 'Cape / Jacket Style Layered Anarkali',
+        category: 'Anarkalis & Gowns',
+        price: 3200,
+        tag: 'Couture',
+        includes: 'Inner flared Anarkali + detachable embroidered/sheer jacket & full lining • 6–8 Days',
+        desc: 'Two-piece layered Anarkali ensemble tailored with structured shoulders and flowing floor-length hem.',
+        image: 'Anarkali/AK 103.png'
+      },
+      {
+        id: 'AK-104',
+        name: 'Evening Corset / Pleated Reception Gown',
+        category: 'Anarkalis & Gowns',
+        price: 2800,
+        tag: 'Partywear',
+        includes: 'Boned/padded bodice, box-pleated or A-line skirt, satin lining & concealed zip • 6–7 Days',
+        desc: 'Red-carpet inspired evening gown crafted from your satin, velvet, or sequined fabric.',
+        image: 'Anarkali/AK 104.png'
+      },
+      {
+        id: 'AK-105',
+        name: 'Empire-Waist Georgette / Chiffon Maxi Gown',
+        category: 'Anarkalis & Gowns',
+        price: 2100,
+        tag: 'Lightweight',
+        includes: 'Soft gathered empire waist, bishop/ruffle sleeves & breathable butter-crepe lining • 5–6 Days',
+        desc: 'Breezy, flowy maxi gown tailored for mehendi, haldi, and daytime celebrations.',
+        image: 'Anarkali/AK 105.png'
+      },
+      {
+        id: 'AK-106',
+        name: 'Umbrella-Cut Silk Anarkali with Churidar',
+        category: 'Anarkalis & Gowns',
+        price: 2600,
+        tag: 'Bestseller',
+        includes: '360-degree circular umbrella flare, fitted bodice, churidar & dupatta edging • 5–7 Days',
+        desc: 'Seamless circular flare Anarkali that showcases rich silk borders without vertical panel breaks.',
+        image: 'Anarkali/AK 106.png'
+      },
+
+      // --- BRIDAL (6 Designs) ---
+      {
+        id: 'BL-101',
+        name: 'Bridal Lehenga Skirt & Dupatta Finishing',
+        category: 'Bridal',
+        price: 4500,
+        tag: 'Bridal Couture',
+        includes: 'Double lining, heavy can-can attachment, drawstring & tassels • 7–10 Days',
+        desc: 'Full lehenga tailoring from unstitched bridal panels with structured waist fit and dupatta border finishing.',
+        image: 'Bridal.png'
+      },
+      {
+        id: 'BL-102',
+        name: 'Complete Bridal 3-Piece Ensemble (Choli + Lehenga + Dupatta)',
+        category: 'Bridal',
+        price: 6500,
+        tag: 'Complete Bridal',
+        includes: 'Padded bridal choli + double-lined can-can lehenga + heavy border dupatta finishing • 8–10 Days',
+        desc: 'End-to-end bridal outfit tailoring from your unstitched bridal set with 2 complimentary trial fittings.',
+        image: 'Bridal/BL 102.png'
+      },
+      {
+        id: 'BL-103',
+        name: 'Panelled Silk / Banarasi Bridal Lehenga',
+        category: 'Bridal',
+        price: 4800,
+        tag: 'Heritage',
+        includes: '16–24 kali silk pattern matching, buckram hem stiffness, can-can & silk lining • 7–9 Days',
+        desc: 'Precision motif-matched kalidar lehenga tailored from Banarasi brocade or Kanjeevaram silk.',
+        image: 'Bridal/BL 103.webp'
+      },
+      {
+        id: 'BL-104',
+        name: 'Bridal Velvet / Silk Dupatta & Veil Finishing',
+        category: 'Bridal',
+        price: 3800,
+        tag: 'Bridal Detail',
+        includes: '4-side heavy zardosi/gota border attachment, satin facing & corner latkans • 5–6 Days',
+        desc: 'Custom border framing and corner weighting so your bridal head veil and shoulder dupatta drape effortlessly.',
+        image: 'Bridal/BL 104.jpg'
+      },
+      {
+        id: 'BL-105',
+        name: 'Sangeet / Reception Trail Lehenga Stitching',
+        category: 'Bridal',
+        price: 5200,
+        tag: 'Reception Special',
+        includes: 'Sculpted mermaid/A-line cut, sweeping back trail, structured can-can & zip • 8–10 Days',
+        desc: 'Dramatic reception lehenga engineered with balanced internal crinoline so you can walk and dance comfortably.',
+        image: 'Bridal/BL 105.webp'
+      },
+      {
+        id: 'BL-106',
+        name: 'Bridal Peplum Top & Sharara Stitching',
+        category: 'Bridal',
+        price: 3400,
+        tag: 'Mehendi Favorite',
+        includes: 'Flared peplum kurti with padded cups + high-flare bridal sharara & lining • 6–8 Days',
+        desc: 'Regal bridal peplum-sharara silhouette tailored for vibrant mehendi and sangeet ceremonies.',
+        image: 'Bridal/BL 106.jpeg'
+      },
+
+      // --- ALTERATIONS & DRAPING (5 Designs) ---
+      {
+        id: 'SR-101',
+        name: 'Saree Fall, Pico & 1-Minute Pre-Pleating',
+        category: 'Alterations & Draping',
+        price: 650,
+        tag: '48-Hr Service',
+        includes: 'Matched fall stitching, fine pico & custom waist-pleat conversion • 2 Days',
+        desc: 'Convert your silk or party saree into an effortless ready-to-drape saree tailored to your height and waist.',
+        image: 'Saree/SL 101.png'
+      },
+      {
+        id: 'SR-102',
+        name: 'Saree Fall & Fine Pico Finishing',
+        category: 'Alterations & Draping',
+        price: 350,
+        tag: 'Same / Next Day',
+        includes: 'Color-matched pure cotton fall, invisible hand/machine hemming & rolled pico • 2 Days',
+        desc: 'Neat, pucker-free fall and edge finishing to protect delicate silk and chiffon saree borders.',
+        image: 'Saree/SL 102.png'
+      },
+      {
+        id: 'SR-103',
+        name: 'Blouse / Kurti Custom Size Alteration',
+        category: 'Alterations & Draping',
+        price: 450,
+        tag: 'Quick Fix',
+        includes: 'Chest/waist resizing, sleeve adjustment, hook replacement & shoulder fix • 2 Days',
+        desc: 'Precision resizing and shoulder-drop correction for readymade or previously stitched blouses and suits.',
+        image: 'Saree/SL 103.png'
+      },
+      {
+        id: 'SR-104',
+        name: 'Saree Kuchu / Tassel & Pallu Edging',
+        category: 'Alterations & Draping',
+        price: 550,
+        tag: 'Traditional',
+        includes: 'Hand-knotted silk thread tassels, bead accents & neat pallu hemming • 3 Days',
+        desc: 'Traditional South Indian saree kuchu and decorative pallu finishing matched to your saree zari.',
+        image: 'Saree/SL 104.png'
+      },
+      {
+        id: 'SR-105',
+        name: 'Silk Petticoat / Saree Shapewear Stitching',
+        category: 'Alterations & Draping',
+        price: 750,
+        tag: 'Custom Fit',
+        includes: '6-kali cotton/satin petticoat or mermaid-cut saree skirt matched to saree shade • 3 Days',
+        desc: 'Custom-fitted inskirt tailored to your exact waist and floor length for smooth saree draping.',
+        image: 'Saree/SL 105.png'
+      }
+    ];
+
+    const MIN_COUPON_SUBTOTAL = 5000;
+
+    let cart = JSON.parse(localStorage.getItem('vastra_stitch_list') || '[]');
+    let wishlist = new Set(JSON.parse(localStorage.getItem('vastra_saved_styles') || '[]'));
+    let activeCategory = 'All';
+    let searchQuery = '';
+    let showOnlyWishlist = false;
+    let discountApplied = false;
+    let activePayTab = 'upi';
+    let refPhotoName = '';
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    function saveState() {
+      localStorage.setItem('vastra_stitch_list', JSON.stringify(cart));
+      localStorage.setItem('vastra_saved_styles', JSON.stringify([...wishlist]));
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function syncSearch(val) {
+      searchQuery = val.toLowerCase();
+      const dInput = document.getElementById('searchInput');
+      const mInput = document.getElementById('mobileSearchInput');
+      if (dInput && dInput.value !== val) dInput.value = val;
+      if (mInput && mInput.value !== val) mInput.value = val;
+      renderCatalog();
+    }
+
+    function copyCode(code) {
+      navigator.clipboard?.writeText(code);
+      document.getElementById('couponInput').value = code;
+      showToast(`Code ${code} copied! Valid on orders ₹5,000+.`);
+    }
+
+    function bookHomeVisit() {
+      const doorstepRadio = document.querySelector('input[name="locationMode"][value="doorstep"]');
+      if (doorstepRadio) {
+        doorstepRadio.checked = true;
+        toggleLocationMode();
+      }
+      showToast('Home Measurement & Cloth Pickup selected!');
+      document.getElementById('checkout-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function handleServiceSelectionChange() {
+      const select = document.getElementById('serviceSelect');
+      const opt = select.options[select.selectedIndex];
+      const isNoDesign = opt.dataset.custom === 'true';
+      document.getElementById('noDesignNote').classList.toggle('hidden', !isNoDesign);
+      calculateTotal();
+    }
+
+    function updateMinDate() {
+      const select = document.getElementById('serviceSelect');
+      const express = document.getElementById('expressCheck').checked;
+      const baseDays = Number(select.options[select.selectedIndex].dataset.days || 2);
+      const minDays = express ? 2 : baseDays;
+
+      const minDate = new Date();
+      minDate.setDate(minDate.getDate() + minDays);
+      const iso = minDate.toISOString().split('T')[0];
+
+      const dateInput = document.getElementById('deliveryDate');
+      dateInput.min = iso;
+      if (!dateInput.value || dateInput.value < iso) {
+        dateInput.value = iso;
+      }
+      document.getElementById('leadTimeHint').textContent = express
+        ? 'Express 48-Hr active: earliest delivery is 2 days from today.'
+        : `Earliest date for this service: ${minDays} days from today.`;
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalogGrid');
+      const banner = document.getElementById('wishlistBanner');
+      const wBtn = document.getElementById('wishlistBtn');
+
+      if (showOnlyWishlist) {
+        banner.classList.remove('hidden');
+        wBtn.classList.add('bg-burgundy', 'text-cream');
+        wBtn.classList.remove('text-burgundy');
+      } else {
+        banner.classList.add('hidden');
+        wBtn.classList.remove('bg-burgundy', 'text-cream');
+        wBtn.classList.add('text-burgundy');
+      }
+
+      const filtered = catalogData.filter(item => {
+        const matchesCat = activeCategory === 'All' || item.category === activeCategory;
+        const matchesSearch = item.name.toLowerCase().includes(searchQuery) || item.category.toLowerCase().includes(searchQuery) || item.id.toLowerCase().includes(searchQuery);
+        const matchesWish = !showOnlyWishlist || wishlist.has(item.id);
+        return matchesCat && matchesSearch && matchesWish;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 text-muted text-sm">No stitching services match your current filter.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const isWished = wishlist.has(item.id);
+        return `
+          <div class="bg-white rounded-2xl overflow-hidden border border-gold/25 shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="relative h-64 overflow-hidden bg-sand cursor-pointer" onclick="openProductModal('${item.id}')">
+              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover object-top hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 left-3 bg-burgundy text-cream text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">${item.tag}</span>
+              <button onclick="event.stopPropagation(); toggleWish('${item.id}')" aria-label="Save style" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/90 flex items-center justify-center text-burgundy shadow hover:scale-105 transition">
+                ${isWished ? '♥' : '♡'}
+              </button>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div class="cursor-pointer" onclick="openProductModal('${item.id}')">
+                <span class="text-[11px] text-muted font-medium">${item.category} • ${item.id}</span>
+                <h3 class="font-semibold text-sm text-charcoal mt-1 leading-snug hover:text-burgundy transition">${item.name}</h3>
+              </div>
+              <div class="pt-2 border-t border-sand flex items-center justify-between gap-2">
+                <span class="font-bold text-base text-burgundy">₹${item.price.toLocaleString('en-IN')}</span>
+                <button onclick="addToCart('${item.id}')" class="bg-sand hover:bg-burgundy text-burgundy hover:text-cream text-xs font-bold px-3.5 py-2 rounded-full transition">
+                  + Add Stitching
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openProductModal(id) {
+      const item = catalogData.find(p => p.id === id);
+      if (!item) return;
+
+      document.getElementById('modalImg').src = item.image;
+      document.getElementById('modalImg').alt = item.name;
+      document.getElementById('modalMeta').textContent = `${item.category} • ${item.id}`;
+      document.getElementById('modalTitle').textContent = item.name;
+      document.getElementById('modalPrice').textContent = `₹${item.price.toLocaleString('en-IN')} (Stitching Charge)`;
+      document.getElementById('modalDesc').textContent = item.desc;
+      document.getElementById('modalIncludes').textContent = `Includes: ${item.includes}`;
+
+      document.getElementById('modalAddBtn').onclick = () => {
+        addToCart(item.id);
+        closeProductModal();
+      };
+      document.getElementById('productModal').classList.remove('hidden');
+    }
+
+    function closeProductModal() {
+      document.getElementById('productModal').classList.add('hidden');
+    }
+
+    function selectCategory(cat, shouldScroll = false) {
+      activeCategory = cat;
+      showOnlyWishlist = false;
+      document.querySelectorAll('.cat-tab').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.classList.add('bg-burgundy', 'text-cream');
+          btn.classList.remove('bg-sand', 'text-charcoal');
+        } else {
+          btn.classList.remove('bg-burgundy', 'text-cream');
+          btn.classList.add('bg-sand', 'text-charcoal');
+        }
+      });
+      renderCatalog();
+      if (shouldScroll) {
+        document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function toggleWish(id) {
+      if (wishlist.has(id)) {
+        wishlist.delete(id);
+        showToast('Removed from saved styles');
+      } else {
+        wishlist.add(id);
+        showToast('Saved stitching style');
+      }
+      document.getElementById('wishlistCount').textContent = wishlist.size;
+      saveState();
+      renderCatalog();
+    }
+
+    function toggleWishlistFilter() {
+      showOnlyWishlist = !showOnlyWishlist;
+      renderCatalog();
+      if (showOnlyWishlist) {
+        document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function addToCart(id) {
+      const service = catalogData.find(p => p.id === id);
+      const existing = cart.find(c => c.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ ...service, qty: 1 });
+      saveState();
+      updateCartUI();
+      showToast(`Added ${service.name} to stitching list`);
+      openCart();
+    }
+
+    function changeCartQty(id, delta) {
+      const idx = cart.findIndex(c => c.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveState();
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      document.getElementById('cartCount').textContent = totalItems;
+      document.getElementById('wishlistCount').textContent = wishlist.size;
+
+      const container = document.getElementById('cartItemsContainer');
+      if (!cart.length) {
+        container.innerHTML = `<p class="text-sm text-muted text-center py-12">Your stitching list is empty. Add services above or select one in the booking form below.</p>`;
+      } else {
+        container.innerHTML = cart.map(item => `
+          <div class="flex gap-3 bg-white p-3.5 rounded-xl border border-gold/25">
+            <img src="${item.image}" alt="${item.name}" class="w-16 h-20 object-cover object-top rounded-lg" />
+            <div class="flex-1">
+              <h4 class="text-xs font-bold text-charcoal leading-snug">${item.name}</h4>
+              <p class="text-xs text-burgundy font-bold mt-1">₹${(item.price * item.qty).toLocaleString('en-IN')}</p>
+              <div class="flex items-center gap-2 mt-2">
+                <button onclick="changeCartQty('${item.id}', -1)" class="w-6 h-6 rounded-full bg-sand text-xs font-bold hover:bg-gold/40">-</button>
+                <span class="text-xs font-semibold">${item.qty}</span>
+                <button onclick="changeCartQty('${item.id}', 1)" class="w-6 h-6 rounded-full bg-sand text-xs font-bold hover:bg-gold/40">+</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      const bagSub = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      document.getElementById('drawerSubtotal').textContent = `₹${bagSub.toLocaleString('en-IN')}`;
+      calculateTotal();
+    }
+
+    function openCart() {
+      document.getElementById('cartDrawer').classList.remove('hidden');
+    }
+
+    function closeCart() {
+      document.getElementById('cartDrawer').classList.add('hidden');
+    }
+
+    function proceedToCheckoutFromDrawer() {
+      closeCart();
+      document.getElementById('checkout-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function quickSelectService(price) {
+      const select = document.getElementById('serviceSelect');
+      for (let i = 0; i < select.options.length; i++) {
+        if (Number(select.options[i].value) === price) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      updateMinDate();
+      handleServiceSelectionChange();
+      showToast('Tailoring service selected in booking form');
+      document.getElementById('checkout-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function previewRefPhoto(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      refPhotoName = file.name;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        document.getElementById('refPreviewImg').src = ev.target.result;
+        document.getElementById('refPreviewWrap').classList.remove('hidden');
+      };
+      reader.readAsDataURL(file);
+      showToast(`Reference attached: ${file.name}`);
+    }
+
+    function clearRefPhoto() {
+      refPhotoName = '';
+      document.getElementById('refPhotoInput').value = '';
+      document.getElementById('refPreviewWrap').classList.add('hidden');
+    }
+
+    function toggleLocationMode() {
+      const mode = document.querySelector('input[name="locationMode"]:checked').value;
+      const doorstep = document.getElementById('doorstepFields');
+      const studioBox = document.getElementById('studioInfoBox');
+      const addrInput = document.getElementById('custAddress');
+      const pinInput = document.getElementById('custPincode');
+
+      const studioCard = document.getElementById('locCard-studio');
+      const doorstepCard = document.getElementById('locCard-doorstep');
+
+      if (mode === 'doorstep') {
+        doorstep.classList.remove('hidden');
+        studioBox.classList.add('hidden');
+        addrInput.required = true;
+        pinInput.required = true;
+        doorstepCard.classList.add('border-2', 'border-burgundy', 'bg-cream/60');
+        doorstepCard.classList.remove('border', 'border-gold/40', 'bg-white');
+        studioCard.classList.remove('border-2', 'border-burgundy', 'bg-cream/60');
+        studioCard.classList.add('border', 'border-gold/40', 'bg-white');
+      } else {
+        doorstep.classList.add('hidden');
+        studioBox.classList.remove('hidden');
+        addrInput.required = false;
+        pinInput.required = false;
+        studioCard.classList.add('border-2', 'border-burgundy', 'bg-cream/60');
+        studioCard.classList.remove('border', 'border-gold/40', 'bg-white');
+        doorstepCard.classList.remove('border-2', 'border-burgundy', 'bg-cream/60');
+        doorstepCard.classList.add('border', 'border-gold/40', 'bg-white');
+      }
+      calculateTotal();
+    }
+
+    function applyCoupon() {
+      const code = document.getElementById('couponInput').value.trim().toUpperCase();
+      const msg = document.getElementById('couponMsg');
+      msg.classList.remove('hidden');
+      const currentSub = getSubtotalOnly();
+
+      if (code !== 'VASTRA10') {
+        discountApplied = false;
+        msg.textContent = 'Invalid promo code. Use VASTRA10.';
+        msg.className = 'text-xs text-red-600 font-semibold';
+      } else if (currentSub < MIN_COUPON_SUBTOTAL) {
+        discountApplied = false;
+        const needed = MIN_COUPON_SUBTOTAL - currentSub;
+        msg.textContent = `Add ₹${needed.toLocaleString('en-IN')} more to unlock 10% off with VASTRA10.`;
+        msg.className = 'text-xs text-amber-700 font-semibold';
+      } else {
+        discountApplied = true;
+        msg.textContent = '✓ Coupon VASTRA10 applied (10% off)!';
+        msg.className = 'text-xs text-emerald-700 font-semibold';
+        showToast('10% discount applied!');
+      }
+      calculateTotal();
+    }
+
+    function getSubtotalOnly() {
+      const serviceSelect = document.getElementById('serviceSelect');
+      const selectedOpt = serviceSelect.options[serviceSelect.selectedIndex];
+      const isNoDesign = selectedOpt.dataset.custom === 'true';
+      const servicePrice = Number(serviceSelect.value);
+      const serviceQty = Math.max(1, Number(document.getElementById('serviceQty').value) || 1);
+      let addonTotal = 0;
+      document.querySelectorAll('.addon-check:checked').forEach(cb => addonTotal += Number(cb.value));
+      const bagTotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const tailoringTotal = (!isNoDesign && servicePrice > 0) ? (servicePrice + addonTotal) * serviceQty : 0;
+      return bagTotal + tailoringTotal;
+    }
+
+    function switchPayTab(tab) {
+      activePayTab = tab;
+      ['upi', 'card', 'netbanking'].forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        const panel = document.getElementById(`panel-${t}`);
+        if (t === tab) {
+          btn.classList.add('bg-burgundy', 'text-cream');
+          btn.classList.remove('text-charcoal');
+          panel.classList.remove('hidden');
+        } else {
+          btn.classList.remove('bg-burgundy', 'text-cream');
+          btn.classList.add('text-charcoal');
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    function copyUpi() {
+      navigator.clipboard?.writeText('mdaaqib29-1@okaxis');
+      showToast('UPI ID copied: mdaaqib29-1@okaxis');
+    }
+
+    function calculateTotal() {
+      const serviceSelect = document.getElementById('serviceSelect');
+      const selectedOpt = serviceSelect.options[serviceSelect.selectedIndex];
+      const isNoDesign = selectedOpt.dataset.custom === 'true';
+      const servicePrice = Number(serviceSelect.value);
+      const serviceQty = Math.max(1, Number(document.getElementById('serviceQty').value) || 1);
+      const serviceName = selectedOpt.text;
+
+      let addonTotal = 0;
+      const selectedAddons = [];
+      document.querySelectorAll('.addon-check:checked').forEach(cb => {
+        addonTotal += Number(cb.value);
+        selectedAddons.push(cb.dataset.label);
+      });
+
+      const bagTotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const tailoringTotal = (!isNoDesign && servicePrice > 0) ? (servicePrice + addonTotal) * serviceQty : 0;
+      const subtotal = bagTotal + tailoringTotal;
+
+      // Auto-revoke coupon if subtotal drops below ₹5,000
+      if (discountApplied && subtotal < MIN_COUPON_SUBTOTAL) {
+        discountApplied = false;
+        const msg = document.getElementById('couponMsg');
+        msg.classList.remove('hidden');
+        msg.textContent = 'VASTRA10 requires a minimum subtotal of ₹5,000.';
+        msg.className = 'text-xs text-amber-700 font-semibold';
+      }
+
+      const discount = discountApplied ? Math.round(subtotal * 0.1) : 0;
+      const locationMode = document.querySelector('input[name="locationMode"]:checked').value;
+      const shipping = locationMode === 'doorstep' ? 250 : 0;
+      const taxable = Math.max(0, subtotal - discount);
+      const grandTotal = taxable + shipping;
+
+      // Render Breakdown
+      const breakdownEl = document.getElementById('priceBreakdown');
+      let rows = [];
+      if (isNoDesign) {
+        rows.push(`<div class="flex justify-between gap-2 text-xs text-burgundy font-medium"><span>No Listed Design Selected (Custom / Consultation)</span><span class="shrink-0">TBD</span></div>`);
+      } else if (servicePrice > 0) {
+        rows.push(`<div class="flex justify-between gap-2"><span>${serviceName} × ${serviceQty}</span><span class="font-semibold shrink-0">₹${(servicePrice * serviceQty).toLocaleString('en-IN')}</span></div>`);
+        if (addonTotal > 0) {
+          rows.push(`<div class="flex justify-between gap-2 text-xs text-muted"><span>Add-ons (${selectedAddons.join(', ')}) × ${serviceQty}</span><span class="shrink-0">₹${(addonTotal * serviceQty).toLocaleString('en-IN')}</span></div>`);
+        }
+      }
+      cart.forEach(item => {
+        rows.push(`<div class="flex justify-between gap-2"><span>${item.name} × ${item.qty}</span><span class="font-semibold shrink-0">₹${(item.price * item.qty).toLocaleString('en-IN')}</span></div>`);
+      });
+      if (!rows.length) {
+        rows.push(`<p class="text-xs text-muted">Select a stitching service above or add items to your stitching list.</p>`);
+      }
+      breakdownEl.innerHTML = rows.join('');
+
+      document.getElementById('subtotalText').textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+      const discountRow = document.getElementById('discountRow');
+      if (discount > 0) {
+        discountRow.classList.remove('hidden');
+        document.getElementById('discountText').textContent = `-₹${discount.toLocaleString('en-IN')}`;
+      } else {
+        discountRow.classList.add('hidden');
+      }
+      document.getElementById('shippingText').textContent = `₹${shipping}`;
+      document.getElementById('grandTotalText').textContent = `₹${grandTotal.toLocaleString('en-IN')}`;
+
+      // Payment Plan styling & math
+      const payPlan = document.querySelector('input[name="payPlan"]:checked').value;
+      ['full', 'advance', 'cod', 'studio'].forEach(p => {
+        const card = document.getElementById(`planCard-${p}`);
+        if (p === payPlan) {
+          card.classList.add('border-2', 'border-burgundy', 'bg-cream', 'text-burgundy');
+          card.classList.remove('border', 'border-gold/40', 'text-charcoal');
+        } else {
+          card.classList.remove('border-2', 'border-burgundy', 'bg-cream', 'text-burgundy');
+          card.classList.add('border', 'border-gold/40', 'text-charcoal');
+        }
+      });
+
+      const payBox = document.getElementById('paymentMethodsBox');
+      const submitBtn = document.getElementById('submitOrderBtn');
+      const isPayLater = payPlan === 'studio' || payPlan === 'cod';
+      const payableNow = isPayLater ? 0 : payPlan === 'advance' ? Math.ceil(grandTotal / 2) : grandTotal;
+
+      // Dynamic UPI Deep Link
+      document.getElementById('upiDeepLink').href = `upi://pay?pa=mdaaqib29-1@okaxis&pn=VASTRA%20BOUTIQUE&am=${payableNow}&cu=INR&tn=VastraTailoringOrder`;
+
+      if (payableNow === 0 && isNoDesign) {
+        payBox.classList.add('hidden');
+        submitBtn.textContent = 'Confirm Booking (Quote After Consultation)';
+      } else if (payPlan === 'cod') {
+        payBox.classList.add('hidden');
+        submitBtn.textContent = `Confirm COD Booking (Pay ₹${grandTotal.toLocaleString('en-IN')} on Delivery)`;
+      } else if (payPlan === 'studio') {
+        payBox.classList.add('hidden');
+        submitBtn.textContent = `Confirm Booking (Pay ₹${grandTotal.toLocaleString('en-IN')} at Studio)`;
+      } else if (payPlan === 'advance') {
+        payBox.classList.remove('hidden');
+        submitBtn.textContent = `Pay 50% Advance ₹${payableNow.toLocaleString('en-IN')} & Confirm`;
+      } else {
+        payBox.classList.remove('hidden');
+        submitBtn.textContent = `Confirm & Pay ₹${payableNow.toLocaleString('en-IN')}`;
+      }
+
+      return { subtotal, discount, shipping, grandTotal, payableNow, payPlan, locationMode, serviceName, servicePrice, serviceQty, addonTotal, selectedAddons, isNoDesign };
+    }
+
+    function handleOrderSubmit(e) {
+      e.preventDefault();
+      const summary = calculateTotal();
+      const hasAnySelection = summary.grandTotal > 0 || summary.isNoDesign || cart.length > 0;
+      if (!hasAnySelection) {
+        showToast('Please select a stitching service or choose "No Design Selected" to confirm.');
+        return;
+      }
+
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const email = document.getElementById('custEmail').value.trim();
+      const date = document.getElementById('deliveryDate').value;
+      const slot = document.getElementById('timeSlot').value;
+
+      const homeVisitServices = [];
+      if (summary.locationMode === 'doorstep') {
+        document.querySelectorAll('.home-visit-opt:checked').forEach(cb => homeVisitServices.push(cb.value));
+      }
+
+      const address = summary.locationMode === 'doorstep'
+        ? `Home Visit (${homeVisitServices.join(', ') || 'Measurement & Cloth Pickup'}): ${document.getElementById('custAddress').value.trim()}, ${document.getElementById('custCity').value.trim()} - ${document.getElementById('custPincode').value.trim()}`
+        : 'Studio Visit: 1st Main Rd, Talacauvery Layout, Basavanagara, Bengaluru 560037';
+
+      const meas = [
+        document.getElementById('measBust').value && `Bust: ${document.getElementById('measBust').value}"`,
+        document.getElementById('measWaist').value && `Waist: ${document.getElementById('measWaist').value}"`,
+        document.getElementById('measHip').value && `Hip: ${document.getElementById('measHip').value}"`,
+        document.getElementById('measLength').value && `Length: ${document.getElementById('measLength').value}"`
+      ].filter(Boolean).join(', ');
+      const notes = document.getElementById('styleNotes').value.trim();
+
+      const orderId = 'VB-' + Math.floor(100000 + Math.random() * 900000);
+      const paidNow = summary.payableNow;
+      const balanceDue = summary.grandTotal - paidNow;
+
+      const paymentModeLabel = summary.payPlan === 'cod'
+        ? 'Cash on Delivery (COD)'
+        : summary.payPlan === 'studio'
+          ? 'Pay at Studio'
+          : activePayTab.toUpperCase();
+
+      const receiptHtml = `
+        <div class="flex justify-between text-xs border-b border-sand pb-3">
+          <div>
+            <p class="text-muted">Booking Reference</p>
+            <p class="font-bold text-burgundy text-sm">${orderId}</p>
+          </div>
+          <div class="text-right">
+            <p class="text-muted">Delivery / Visit Slot</p>
+            <p class="font-bold">${date} (${slot})</p>
+          </div>
+        </div>
+        <div class="space-y-1 text-xs border-b border-sand pb-3">
+          <p><span class="text-muted">Customer:</span> <strong>${name}</strong> (${phone})</p>
+          <p><span class="text-muted">Email:</span> ${email}</p>
+          <p><span class="text-muted">Service Mode:</span> ${address}</p>
+          <p><span class="text-muted">Payment Mode:</span> <strong>${paymentModeLabel}</strong></p>
+          ${meas ? `<p><span class="text-muted">Measurements:</span> ${meas}</p>` : ''}
+          ${notes ? `<p><span class="text-muted">Style Notes:</span> ${notes}</p>` : ''}
+          ${refPhotoName ? `<p><span class="text-muted">Reference Photo:</span> ${refPhotoName}</p>` : ''}
+        </div>
+        <div class="space-y-1.5 text-xs border-b border-sand pb-3">
+          ${summary.isNoDesign ? `<div class="flex justify-between text-burgundy font-medium"><span>No Listed Design Selected (Custom / Consultation) × ${summary.serviceQty}</span><span>Quote TBD</span></div>` : ''}
+          ${!summary.isNoDesign && summary.servicePrice > 0 ? `<div class="flex justify-between"><span>${summary.serviceName} × ${summary.serviceQty}</span><span>₹${(summary.servicePrice * summary.serviceQty).toLocaleString('en-IN')}</span></div>` : ''}
+          ${!summary.isNoDesign && summary.servicePrice > 0 && summary.addonTotal > 0 ? `<div class="flex justify-between text-muted"><span>Add-ons (${summary.selectedAddons.join(', ')}) × ${summary.serviceQty}</span><span>₹${(summary.addonTotal * summary.serviceQty).toLocaleString('en-IN')}</span></div>` : ''}
+          ${cart.map(i => `<div class="flex justify-between"><span>${i.name} × ${i.qty}</span><span>₹${(i.price * i.qty).toLocaleString('en-IN')}</span></div>`).join('')}
+          ${summary.discount > 0 ? `<div class="flex justify-between text-emerald-700"><span>Promo Discount (VASTRA10)</span><span>-₹${summary.discount.toLocaleString('en-IN')}</span></div>` : ''}
+          ${summary.shipping > 0 ? `<div class="flex justify-between text-muted"><span>Home Measurement &amp; Cloth Pickup</span><span>₹${summary.shipping}</span></div>` : ''}
+        </div>
+        <div class="space-y-1 text-sm">
+          <div class="flex justify-between font-bold"><span>Grand Total</span><span>₹${summary.grandTotal.toLocaleString('en-IN')}</span></div>
+          <div class="flex justify-between text-emerald-700 font-semibold"><span>Paid Online</span><span>₹${paidNow.toLocaleString('en-IN')}</span></div>
+          <div class="flex justify-between text-burgundy font-semibold"><span>Balance Due (${summary.payPlan === 'cod' ? 'Cash on Delivery' : 'On Delivery'})</span><span>₹${balanceDue.toLocaleString('en-IN')}</span></div>
+        </div>
+      `;
+
+      document.getElementById('receiptBody').innerHTML = receiptHtml;
+
+      const waLines = [
+        `Hello VASTRA BOUTIQUE! Tailoring booking ${orderId} confirmed.`,
+        `Name: ${name} (${phone})`,
+        `Date & Slot: ${date} | ${slot}`,
+        `Mode: ${address}`,
+        `Payment Mode: ${paymentModeLabel}`,
+        summary.isNoDesign ? `Design: No Listed Design Selected (Custom / Consultation) x${summary.serviceQty}` : (summary.servicePrice > 0 ? `Service: ${summary.serviceName} x${summary.serviceQty}` : ''),
+        summary.selectedAddons.length ? `Add-ons: ${summary.selectedAddons.join(', ')}` : '',
+        cart.length ? `Stitching List: ${cart.map(i => `${i.name} x${i.qty}`).join('; ')}` : '',
+        meas ? `Measurements: ${meas}` : '',
+        notes ? `Notes: ${notes}` : '',
+        refPhotoName ? `Reference Photo: ${refPhotoName}` : '',
+        `Total: ₹${summary.grandTotal} | Paid: ₹${paidNow} | Balance Due: ₹${balanceDue}`
+      ].filter(Boolean).join('\n');
+
+      document.getElementById('whatsappReceiptLink').href = `https://wa.me/919036378573?text=${encodeURIComponent(waLines)}`;
+      document.getElementById('receiptModal').classList.remove('hidden');
+
+      // Reset stitching list after successful booking
+      cart = [];
+      saveState();
+      updateCartUI();
+    }
+
+    function closeReceipt() {
+      document.getElementById('receiptModal').classList.add('hidden');
+    }
+
+    // Escape key closes modals & drawers
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeProductModal();
+        closeCart();
+        closeReceipt();
+      }
+    });
+
+    // Initialize
+    updateMinDate();
+    handleServiceSelectionChange();
+    renderCatalog();
+    updateCartUI();
+  </script>
+</body>
+</html>
